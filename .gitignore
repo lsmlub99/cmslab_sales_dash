@@ -8,3 +8,4 @@ venv/
 *.xls
 *.db_jstest/
 sales_dev.db
+exports_sales/
